@@ -2,14 +2,6 @@
  "log": {},
  "day": {},
  "weak": [],
- "tp": 0,
- "learned": [],
- "got": [],
- "gotAt": {},
- "pg": {},
- "beg": {},
- "fin": {},
- "wkhit": {},
  "cfg": {
   "c": "rose",
   "name": "Camélia ",
@@ -29,14 +21,40 @@
   "pace": 2,
   "hstart": "2026-11-22",
   "mode": "auto",
+  "sharePhoto": false,
+  "push": null,
   "avatar": "",
   "photo": ""
  },
  "bk": "2026-11-22",
- "onb": 1,
- "tg": {
-  "2026-11-22": 12
+ "bkSnooze": "",
+ "tp": 0,
+ "learned": [],
+ "got": [
+  "hizb",
+  "juz",
+  "amma"
+ ],
+ "gotAt": {
+  "hizb": "2026-11-29",
+  "juz": "2026-11-29",
+  "amma": "2026-11-29"
  },
+ "pg": {},
+ "wkhit": {},
+ "wkgoal": {},
+ "cheerSeen": "",
+ "notifAsk": "",
+ "beg": {},
+ "fin": {},
+ "duo": null,
+ "onb": 1,
+ "recapSeen": "",
+ "tg": {
+  "2026-11-22": 12,
+  "2026-11-29": 10
+ },
+ "tipRev": 0,
  "app": "monhifz",
- "saved": "2026-11-22T06:29:37.569Z"
+ "saved": "2026-11-28T23:15:50.321Z"
 }
